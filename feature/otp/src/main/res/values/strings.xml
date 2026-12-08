@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="signup_please_enter_the_6_digit_code">Please enter the 6-digit code that has been sent to your email address.</string>
+    <string name="signup_enter_otp">Enter OTP</string>
+    <string name="signup_otp_expired">OTP expired</string>
+    <string name="signup_resend_otp">Resend OTP</string>
+    <string name="invalid_otp">Invalid OTP</string>
+    <string name="notification_text">You provided invalid OTP number combination.</string>
+    <string name="ok">OK</string>
+    <string name="otp_expired">OTP expired. Please send a new one.</string>
+
+</resources>

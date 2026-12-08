@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--    choose account type-->
+    <string name="choose_account_type_header">Choose account type</string>
+
+    <!--    select account currency-->
+    <string name="select_account_currency_header">Select account currency</string>
+
+    <!--    confirm account creation -->
+    <string name="confirm_account_creation_account_currency">Account currency</string>
+    <string name="confirm_account_creation_benefits_header">Account benefits</string>
+    <string name="confirm_account_creation_benefits_text">Text</string>
+    <string name="confirm_account_creation_i_agree_to_the">"I agree to the "</string>
+    <string name="confirm_account_creation_success_notification_header">Account has been created</string>
+    <string name="confirm_account_creation_success_notification_body">A new account is successfully opened.</string>
+
+    <!--    history tab-->
+    <string name="history_tab_header">Transaction history</string>
+
+    <!--    account details-->
+    <string name="account_details_make_account_major_dialog_header">Make an account a major one</string>
+    <string name="account_details_make_account_major_dialog_body">Are you sure you want to make this account your major account?</string>
+    <string name="account_details_make_account_major_notification_body">Your account has been successfully set as the major account.</string>
+    <!--  new account statement-->
+    <string name="new_account_statement_header">New Account Statement</string>
+    <string name="new_account_statement_last_transactions">Last transactions</string>
+    <string name="new_account_statement_filter">Filter</string>
+    <!-- account filter-->
+    <string name="account_filter_header">Filter</string>
+    <string name="account_filter_by_type">Filter by type:</string>
+    <string name="account_filter_apply">Apply</string>
+    <string name="account_filter_by_date">Filter by date</string>
+    <string name="account_filter_by_amount">Filter by amount</string>
+    <string name="sort_by_amount">Sort by amount</string>
+
+    <string name="filter_by_type_1">All transactions</string>
+    <string name="filter_by_type_2">Money in</string>
+    <string name="filter_by_type_3">Payment sent</string>
+
+    <string name="filter_by_date_1">Past week</string>
+    <string name="filter_by_date_2">Past month</string>
+    <string name="filter_by_date_3">Custom period</string>
+
+    <string name="filter_by_amount_1">Ascending</string>
+    <string name="filter_by_amount_2">Descending</string>
+
+    <string name="filter_by_amount_from">From</string>
+    <string name="filter_by_amount_to">To</string>
+    <string name="place_holder">0.0</string>
+    <string name="amount_range_format">%1$s .. %2$s</string>
+
+    <string name="filter_by_date_from">From</string>
+    <string name="filter_by_date_to">To</string>
+    <string name="date_range_format">%1$s - %2$s</string>
+
+    <string name="sorting_ascending">Ascending</string>
+    <string name="sorting_descending">Descending</string>
+
+    <!--  search account statement-->
+    <string name="search_account_statement_button">Generate</string>
+    <string name="search_account_statement_search">Search</string>
+    <string name="search_account_statement_filter">Filter</string>
+    <string name="search_account_statement_generating">Generating your statement...</string>
+    <string name="search_account_statement_error">
+    Oops, something went wrong. The new statement hasn’t been created. Please try again.
+    </string>
+</resources>

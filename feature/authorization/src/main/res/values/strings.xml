@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<!--    Camera-->
+    <string name="camera_take_a_selfie">Take a selfie</string>
+    <string name="camera_face_is_visible">Please ensure your entire face is clearly visible and your eyes are open.</string>
+    <string name="camera_upload_a_photo">Upload a photo</string>
+    <string name="camera_retake_a_photo">Retake a photo</string>
+    <string name="camera_photo_uploaded_title">Photo uploaded</string>
+    <string name="camera_photo_uploaded_text">The photo has been successfully uploaded.</string>
+    <string name="camera_ok">OK</string>
+    <string name="camera_continue">Continue</string>
+    <string name="camera_verify_your_id_document">Verify your ID document</string>
+    <string name="camera_please_take_two_photos">"Please take two photos of your ID. It ensures your identity is securely verified, protecting you against fraud. "</string>
+    <string name="camera_an_example_of_an_id_document">An example of an ID document you need to attach</string>
+    <string name="camera_place_the_back_side_of_your_id">Place the back side of your ID card in a frame</string>
+    <string name="camera_place_the_front_side_of_your_id">Place the front side of your ID card in a frame</string>
+    <string name="camera_please_ensure_that_your_details">Please ensure that your details are indicated clearly and legibly.</string>
+    <string name="camera_the_bank_s_employees_need_this_information">The bank\'s employees need this information to confirm your identity. Please follow these simple instructions:</string>
+    <string name="camera_instruction_1_hold_your_device">Hold your device straight out in front of you</string>
+    <string name="camera_instruction_2_make_sure_your_eyes">Make sure your eyes are clearly visible</string>
+    <string name="camera_instruction_3_remove_anything">Remove anything that covers your face</string>
+    <string name="camera_instruction_4_take_your_selfie">Take your selfie in a well lit space</string>
+    <string name="camera_please_keep_your_face">Please keep your face within the oval</string>
+    <string name="camera_face_path">M233.92,137.96C236.81,29.6 160.08,2.17 121.35,2C22.21,2 0.53,92.64 2.08,137.96C6.72,290.66 61.97,340.38 121.35,337.84C180.74,335.31 230.31,273.42 233.92,137.96Z</string>
+    <string name="go_back">Go back</string>
+    <string name="camera_error1_title">Photo is not uploaded</string>
+    <string name="camera_error1_body">Something went wrong. Please try again.</string>
+    <string name="camera_error2_title">Expired ID Document</string>
+    <string name="camera_error2_body">Your ID document has expired. Please upload a valid document.</string>
+    <string name="camera_error3_title">Duplicate ID Document</string>
+    <string name="camera_error3_body">This document is already registered in the system. Please contact the bank for assistance</string>
+    <string name="camera_error4_title">Verification Failure</string>
+    <string name="camera_error4_body">We could not verify a photo. Please retake the photos and try uploading again or contact support if the issue persists.</string>
+    <string name="camera_please_allow_permissions">Please allow permissions needed to take photos</string>
+
+    <!--    Policy-->
+    <string name="policy_and_terms_of_use">Privacy Policy and Terms of use</string>
+    <string name="policy_by_clicking_on_accept_button">By clicking on “Continue” button you agree to the Privacy Policy and The terms of use of the app and consent to the collection, processing and storage of your personal data.</string>
+    <string name="policy_privacy_policy">Privacy Policy</string>
+    <string name="policy_the_terms_of_use">The terms of use</string>
+    <string name="policy_published_on">" \nPublished on "</string>
+    <string name="policy_published_date">June 4, 2024</string>
+    <string name="policy_andersen_bank_hereinafter_the_bank_">\nAndersen Bank (hereinafter - the Bank) recognizes the expectations of its customers with regard to privacy, confidentiality and security of their personal information that resides with the Bank. Keeping personal information of customers secure and using it solely for activities related to the Bank and preventing any misuse thereof is a top priority of the Bank. The Bank has adopted the privacy policy aimed at protecting the personal information entrusted and disclosed by the customers. This policy governs the way in which the Bank collects, uses, discloses, stores, secures and disposes of personal information and sensitive personal data or information. Privacy policy of Andersen Bank completely meets the requirements established in GDPR.\n</string>
+    <string name="policy_privacy_policy_title"><![CDATA[ \nPrivacy Policy\n ]]></string>
+    <string name="policy_definitions"><![CDATA[ \nDefinitions\n ]]></string>
+    <string name="policy_personal_information_means_any_information">\n”Personal information” means any information that relates to a natural person, which either directly or indirectly, in combination with other information available or likely to be available with the Bank, is capable of identifying such person.\n“Sensitive personal data or information” of a person means such personal information which consists of information relating to: \n\n• name and surname; \n\n• ID document data; \n\n• password; \n\n• PIN-code; \n\n• financial information such as a bank account or a credit card or a debit card or other payment instrument details; \n\n• any detail relating to the above clauses as provided to body corporate for providing service; \n\n• any of the information received under above clauses by the Bank for processing, stored or processed under lawful contract or otherwise. \n</string>
+    <string name="policy_applicability"><![CDATA[ \nApplicability\n ]]></string>
+    <string name="policy_this_privacy_policy_is_applicable">\nThis Privacy Policy is applicable to personal information and sensitive personal data or information collected by the Bank or it’s affiliates directly from the customer or through the Bank’s online portals, mobile apps and electronic communications as also any information collected by the Bank’s server from the customer’s browser.\n</string>
+    <string name="policy_purpose_of_collection_and_use"><![CDATA[ \nPurpose of Collection and Use of Personal Information\n ]]></string>
+    <string name="policy_the_bank_collects_and_uses">\nThe Bank collects and uses the financial information and other personal information from its customers. This information is collected and used for specific business purposes or for other related purposes designated by the Bank or for a lawful purpose to comply with the applicable laws and regulations. The Bank shall not divulge any personal information collected from the customer, for cross selling or any other purposes.\nThe authenticity of the personal information provided by the customer shall not be the responsibility of the Bank.\n</string>
+    <string name="policy_disclosure_of_personal_information"><![CDATA[ \nDisclosure of Personal Information\n ]]></string>
+    <string name="policy_the_personal_information_collected_by_the_bank">\nThe personal information collected by the Bank shall not be disclosed to any other organization except: \n\n1. where the disclosure has been agreed in a written contract or otherwise between the Bank and the customer; \n\n2. where the disclosure has been agreed in a written contract or otherwise between the Bank and the customer; \n\n3. where the Bank is required to disclose the personal information to a third party on a need to-know basis, provided that in such case the Bank shall inform such third party of the confidential nature of the personal information and shall keep the same standards of information/ data security as that of the Bank.\n</string>
+    <string name="policy_reasonable_security_practices"><![CDATA[ \nReasonable Security Practices and Procedures \n ]]></string>
+    <string name="policy_the_security_of_personal_information">\nThe security of personal information is a priority and is protected by maintaining physical, electronic, and procedural safeguards that meet applicable laws. The Bank shall take reasonable steps and measures to protect the security of the customer’s personal information from misuse and loss, un-authorized access, modification or disclosure. The Bank maintains its security systems to ensure that the personal information of the customer is appropriately protected and follows the extant standard encryption norms followed for the transmission of information. The Bank ensures that its employees and affiliates respect the confidentiality of any personal information held by the Bank.\n</string>
+    <string name="policy_contact_information"><![CDATA[ \nContact Information \n ]]></string>
+    <string name="policy_in_order_to_address">"\nIn order to address any discrepancies or grievances related to the personal information residing with the Bank, the customer may visit: "</string>
+    <string name="policy_andersenbank_pl">andersenbank.pl\n</string>
+    <string name="policy_notice_of_change"><![CDATA[ \nNotice of change\n ]]></string>
+    <string name="policy_the_bank_may_from_time_to_time">\nThe Bank may, from time to time, change this Policy. The effective date of this Policy, as stated below, indicates the last time this Policy was revised or materially changed.\n</string>
+    <string name="policy_terms_of_use_title"><![CDATA[ \nTerms of Use\n ]]></string>
+    <string name="policy_by_downloading_and_using">\nBy downloading and using the mobile banking application offered by Andersen Bank for mobile devices (hereinafter - the \"Application\"), you agree to be bound by these terms of use for applications offered by Bank and any other policies, terms or other documents that may be published from time to time, which are expressly incorporated herein by reference, including, but not limited to the existing general terms and conditions of Andersen Bank, and any other agreement between the Bank and you (collectively the \"Terms and Conditions\"). If you do not agree to the Terms and Conditions, you shall not download, install, copy, or otherwise use the Application. \n\nThe following are the Terms of Use for the Service (as defined hereinafter) and the Application. These Terms of Use, which may be amended from time to time, shall apply to any person (referred to herein as\"you\") who accesses or uses any feature of the Application. \n\nThe Service in these Terms of Use means a service available to every customer of Bank allowing them to access banking services provided by Bank with a compatible wireless web-enabled device or other device, each as may be designated by Bank from time to time (\"Device\"). You can enroll to obtain account information and make selected transactions using your Device. Regular account charges will apply to services and features that are accessible through the Service. The telecommunications carrier for your Device may impose an extra fee. \n\nYou are granted a non-exclusive, non-sublicensable, non-transferable, personal, limited license to install and use the Application only on a Device that you own or control, solely for your personal use. \n\nThe Service is provided \"as is\" and without warranty. You acknowledge and agree that from time to time, the Service may be delayed, interrupted or disrupted for an indeterminate period of time due to circumstances beyond the reasonable control of Bank including, without limitation, any inaccuracy, interruption or delay in transmission by the telecommunications carrier used with the Device to access the wireless web, or any interruptions, disruption or failure in the provision of the service, whether caused by strikes, power failures, equipment malfunctions or other reasons. The Bank, its affiliates or a Third Party Licensor shall not be liable for any claim arising from or related to the Service arising from any such delay, interruption, disruption or similar failure. In no event will the Bank or any affiliate or Third Party Licensor be liable for indirect, consequential or special damages, including lost profits, arising from your use of the Service, even if such damages were reasonably foreseeable and notice was given regarding them. These limitations will apply to all causes of action, whether arising from breach of contract, tort (including negligence) or any other legal theory. \n\nBy identifying a device as eligible for use with the Service, the Bank does not recommend, endorse or make any representation or warranty of any kind regarding the performance or operation of such device. You are responsible for the selection of a device and for all issues relating to the operation, performance and costs associated with such device with your telecommunications carrier. \n\nYou undertake to inform Bank as soon as reasonably practicable if you know or suspect that someone else is able to access your Device or the Application, or if your Device has come into possession or control of any unauthorized person. \n\nYou acknowledge and agree that Bank may collect, transmit, store, and use technical, location, and login or other personal data and related information, including but not limited to technical information about your Device, system and application software, and peripherals, and information regarding your location, that is gathered periodically to facilitate the provision of software updates, product support, and other services to you (if any) related to, or in connection with, the Service. \n\nWhen you use the Service or the Application, Bank and third parties that Bank works with may use cookies and/or pixel tags to collect information and store your preferences. Bank may use the information for security purpose, to facilitate navigation, to display information more effectively, and to personalize your experience while using the Service or the Application, as well as for online tracking and marketing purposes. Bank may recognize your Device to assist your use of the Service or the Application. Bank also gathers statistical information about the usage of the Application, for security, fraud prevention and marketing purposes, and to continually improve the design and functionality and understand how the Application is used and to assist Bank with resolving questions regarding the Application. Cookies further may allow Bank to select which of its advertisements or offers are most likely to appeal to you and display them while you are online. Bank may also use cookies in online and mobile advertising to track responses to advertisements and to measure the success of marketing campaigns. You note that cookies and pixel tags do not capture any information that can personally identify you. The information Bank gathers help to improve user experience and may include (without limitation): time and duration of your use of the Application; and pages you viewed while using the Application. \n\nYou must keep your mobile telephone under personal control and your password, account credentials and security details confidential. You must take all reasonable precautions to prevent loss, theft or unauthorized or fraudulent use of your mobile telephone, password, account credentials, security details or other confidential information. \n\nYou shall indemnify the Bank and keep the Bank indemnified against any consequences, claims, proceedings, loses, damages or expenses (including all legal costs on an indemnity basis) which are of reasonable amount whatsoever and howsoever caused (save and except any direct loss or damages caused by gross negligence or misconduct on the part of the Bank) that may arise to be reasonably incurred by the Bank in providing the Service to you arising out of or in connection with any improper use of the Service. \n\nThe Bank has the right to amend, add, delete, replace or supplement any of these Terms of Use at any time, and the same shall become binding on you from the date of their adoption by Bank and shall be deemed to have come to your attention by their being displayed at the websites or any other mode which Bank deems fit. Your continued use of the Service or Application shall constitute your acceptance of any such changes or modifications. You understand and accept that if you do not agree to these Terms or Use or its amendment, addition, deletion, replacement or supplement from time to time, you will be denied to (i) online banking access,(ii) mobile online banking access, and (iii) the access to view e-statement and e-advice.\n</string>
+
+    <!--    Log In-->
+    <string name = "authorization_welcome">Welcome back!</string>
+    <string name = "authorization_welcome_details">Please enter your details below.</string>
+    <string name = "authorization_forgot_password">Forgot password?</string>
+    <string name = "authorization_log_in">Log in</string>
+    <string name = "authorization_pesel_improper_format">Improper PESEL format.</string>
+    <string name = "authorization_pesel_number">PESEL number</string>
+    <string name = "authorization_enter_pesel_number">Enter PESEL number</string>
+    <string name = "authorization_password">Password</string>
+    <string name = "authorization_enter_password">Enter password</string>
+    <string name = "authorization_incorrect_password_length">The password must be from 8 to 22 characters long.</string>
+    <string name = "authorization_incorrect_password_contains">The password must contain at least one number, one uppercase Latin letter, one lowercase Latin letter, and one special symbol.</string>
+    <string name = "authorization_clear">Clear</string>
+    <string name = "authorization_hide_password">Hide password</string>
+    <string name = "authorization_show_password">Show password</string>
+    <string name = "authorization_notification_ok">OK</string>
+    <string name = "authorization_notification_title">Authorization failed</string>
+    <string name = "authorization_notification_body">Incorrect PESEL number or password.</string>
+    <string name = "authorization_first_lock_notification_body">Your account is temporarily locked due to multiple unsuccessful login attempts. Please try again after 15 minutes.</string>
+    <string name = "authorization_after_lock_notification_body">Your account is temporarily locked. Please try again after 15 minutes.</string>
+    <string name = "authorization_lock_timer_info">You can try logging in again once the timer ends</string>
+
+    <!--    Sign Up-->
+    <string name = "signup_continue">Continue</string>
+    <string name = "signup_title">Let’s get started!</string>
+    <string name = "signup_details">Please enter your personal information as in your official documents.</string>
+    <string name = "signup_first_name">First name</string>
+    <string name = "signup_enter_first">Enter first name</string>
+    <string name = "signup_middle_name">Middle name (optional)</string>
+    <string name = "signup_enter_middle">Enter middle name</string>
+    <string name = "signup_last_name">Last name</string>
+    <string name = "signup_enter_last">Enter last name</string>
+    <string name = "signup_date_of_birth">Date of birth</string>
+    <string name = "signup_enter_date_of_birth">Select date of birth</string>
+    <string name = "signup_incorrect_length">Should be from 1 to 50 characters long.</string>
+    <string name = "signup_incorrect_contains">Please use Latin letters only.</string>
+    <string name = "signup_incorrect_pesel_length">Should include 8 characters.</string>
+    <string name = "signup_incorrect_date_of_birth">User must be 18 years and above.</string>
+    <string name = "signup_date_picker_select_date">Select date</string>
+    <string name="sign_up_email">Email</string>
+    <string name="sign_up_email_description">We\'ll send a link to confirm your email. You can do it later. Just click on the link to verify your email.</string>
+    <string name="sign_up_enter_email">Enter email</string>
+    <string name="sign_up_error_email">Improper format. Please use the following format: example@domain.com (.net, .org, etc.).</string>
+    <string name="sign_up_button_continue">Continue</string>
+    <string name="sign_up_id_document_issuing_country">ID Document Issuing Country</string>
+    <string name="sign_up_country">Country</string>
+    <string name="sign_up_select_a_country">Select a country</string>
+    <string name="sign_up_error_country_selection">Please select a valid country</string>
+    <string name="sign_up_id_document_data">ID document data</string>
+    <string name="sign_up_document_type">Document Type</string>
+    <string name="sign_up_select_document_type">Select Document Type</string>
+    <string name="sign_up_id_number">ID number</string>
+    <string name="sign_up_enter_id_number">Enter ID number</string>
+    <string name="sign_up_error_id_number">Only Latin characters of upper case and numbers are allowed.</string>
+    <string name="sign_up_id_issue_date">Issue date</string>
+    <string name="sign_up_enter_issue_date">Enter issue date</string>
+    <string name="sign_up_id_expiry_date">Expiry date</string>
+    <string name="sign_up_enter_expiry_date">Enter expiry date</string>
+    <string name="sign_up_error_expiry_date">Please select a valid expiry date</string>
+    <string name="sign_up_error_issue_date">Please select a valid issue date</string>
+    <string name="sign_up_phone_number">Phone number</string>
+    <string name="sign_up_enter_phone_number">Enter phone number</string>
+    <string name="sign_up_error_phone_number">Only numbers are available</string>
+    <string name="sign_up_residential_address">Residential Address</string>
+    <string name="sign_up_postcode">Postcode (optional)</string>
+    <string name="sign_up_postcode_placeholder">xx-xxx</string>
+    <string name="sign_up_error_postcode">Must contain numbers and dashes only</string>
+    <string name="sign_up_street_name">Street Name</string>
+    <string name="sign_up_enter_street_name">Enter Street Name</string>
+    <string name="sign_up_error_one_street_name">Only Latin letters, numbers, apostrophes, and dashes are allowed</string>
+    <string name="sign_up_error_two_street_name">Should be from 2 to 56 characters long</string>
+    <string name="sign_up_building_number">Building Number</string>
+    <string name="sign_up_enter_building_number">Enter Building Number</string>
+    <string name="sign_up_error_building_number">Only Latin letters, numbers, slashes, and dashes are allowed</string>
+    <string name="sign_up_apartment_number">Apartment Number (optional)</string>
+    <string name="sign_up_enter_apartment_number">Enter Apartment Number</string>
+    <string name="sign_up_error_apartment_number">Only Latin characters (both upper case and lower case), numbers, dashes, and slashes are allowed</string>
+    <string name="sign_up_city">City</string>
+    <string name="sign_up_enter_city_name">Enter City Name</string>
+    <string name="sign_up_error_city">Only Latin letters and spaces are allowed</string>
+    <string name="sign_up_enter_country_name">Enter Country Name</string>
+    <string name="sign_up_document_type_id">ID card</string>
+    <string name="sign_up_document_type_passport">Passport</string>
+
+    <string name="empty_string" />
+    <string name="button_continue">Continue</string>
+
+    <string name="signup_pesel_number">PESEL number</string>
+    <string name="signup_enter_pesel_number">Enter PESEL number</string>
+    <string name="signup_first_entrance">First Entrance</string>
+    <string name="signup_please_enter_your_pesel_number">Please enter your PESEL number.</string>
+    <string name="signup_confirm">Confirm</string>
+    <string name="signup_your_email_is_not_confirmed">Your email is not confirmed</string>
+    <string name="signup_please_check_your_inbox">Please check your inbox or update your email to receive a new confirmation link.</string>
+    <string name="signup_cancel">Cancel</string>
+    <string name="signup_update_email">Update Email</string>
+    <string name="signup_password_strength_strong">Password strength: strong</string>
+    <string name="signup_password_strength_weak">Password strength: weak</string>
+    <string name="signup_create_a_password">Create a password</string>
+    <string name="signup_please_create_a_password">Please create a password.</string>
+    <string name="signup_password">Password</string>
+    <string name="signup_create_password">Create password</string>
+    <string name="signup_confirm_password">Confirm password</string>
+    <string name="signup_the_password_doesn_t_match">The password doesn\'t match</string>
+    <string name="signup_email">Email</string>
+    <string name="signup_enter_email">Enter Email</string>
+    <string name="signup_email_is_not_valid">Email is not valid</string>
+    <string name="signup_please_enter_a_new_email_address">Please enter a new email address. We\'ll send a link to confirm your email. You can do it later. Just click on the link to verify your email.</string>
+    <string name="signup_please_note_that_the_password">Please note that the password should contain:</string>
+    <string name="signup_at_least_one_number">At least one number</string>
+    <string name="signup_at_least_one_uppercase_character">At least one uppercase character</string>
+    <string name="signup_at_least_one_lowercase_character">At least one lowercase character</string>
+    <string name="signup_at_least_one_special_symbol"><![CDATA[At least one special symbol (e. g. ! # $ % & \' * + / = ? ^ _ ` { | } ~ -)]]></string>
+    <string name="signup_only_latin_characters">Only Latin characters</string>
+    <string name="signup_from_8_to_22_characters">From 8 to 22 characters</string>
+
+    <string name = "country_list_search">Search</string>
+    <string name = "country_list_clear_search">Clear search</string>
+    <string name = "country_list_id_document_issuing_country">ID Document issuing country</string>
+    <string name = "country_list_available_countries">Available countries:</string>
+
+    <!--    Password reset-->
+    <string name="reset_a_password">Reset a password</string>
+    <string name="please_create_a_new_password">Please create a new password. Ensure that your new password is different from your previous one for better security.</string>
+    <string name="new_password">New password</string>
+    <string name="enter_new_password">Enter new password</string>
+    <string name="you_ve_used_your_old_password">You\'ve used your old password.</string>
+    <string name="confirm_new_password">Confirm new password</string>
+    <string name="the_password_doesn_t_match">The password doesn\'t match</string>
+    <string name="password_has_been_changed">Password has been changed</string>
+    <string name="the_password_is_successfully_changed">The password is successfully changed</string>
+    <string name="password_ok">OK</string>
+    <string name="please_enter_the_6_digit_code">Please enter the 6-digit code that has been sent to your email address.</string>
+    <string name="otp_is_incorrect">One-time password is incorrect.</string>
+    <string name="reset_password_expired">expired</string>
+    <string name="resend_otp">Resend OTP</string>
+    <string name="otp_expired">OTP Expired</string>
+    <string name="the_otp_has_expired">The OTP has expired. Please request a new one.</string>
+    <string name="password_strength_strong">Password strength: strong</string>
+    <string name="password_strength_weak">Password strength: weak</string>
+    <string name="please_note_that_the_password_should_contain">Please note that the password should contain:</string>
+    <string name="password_requirement_at_least_one_number">At least one number</string>
+    <string name="password_requirement_at_least_one_uppercase_character">At least one uppercase character</string>
+    <string name="password_requirement_at_least_one_lowercase_character">At least one lowercase character</string>
+    <string name="password_requirement_at_least_one_special_symbol">At least one special symbol (!#$%&amp;\'*+/=?^_`{|}~)</string>
+    <string name="password_requirement_only_latin_characters">Only Latin characters</string>
+    <string name="password_requirement_from_8_to_22_characters">From 8 to 22 characters</string>
+    <string name="pesel_error_improper_format">Improper PESEL format</string>
+    <string name="pesel_error_invalid">Invalid PESEL format</string>
+    <string name="country_list_allowed_characters">Only Latin letters, apostrophes, and dashes are allowed.</string>
+    <string name="country_list_no_results_found">No results found</string>
+    <string name="country_list_adjust_search">Try adjusting your search to find what you are looking for</string>
+    <string name="country_list_need_help_contact_us">Need help? Contact us</string>
+    <string name="country_list_no_countries">No Countries</string>
+    <string name="pesel_validationnotification_title">Attention</string>
+    <string name="pesel_validation_notification_body">Incorrect PESEL number</string>
+    <string name="document_id_validation_notification_title">Document ID already registered</string>
+    <string name="phone_validation_notification_body">Phone number already registered</string>
+    <string name="email_validation_notification_body">Email already registered</string>
+    <string name="server_notification_body">Sever temporary unavailable</string>
+    <string name="privacy_policy_string_part">Privacy Policy</string>
+    <string name="terms_of_use_string_part">The terms of Use</string>
+    <string name="i_have_read_and_agree_to_the_string_part">"I have read and agree to the "</string>
+    <string name="and_the_string_part">"\nand "</string>
+    <string name="privacy_tag">PRIVACY</string>
+    <string name="privacy_annotation">privacy</string>
+    <string name="terms_tag">TERMS</string>
+    <string name="terms_annotation">terms</string>
+    <string name="privacy_and_policy_checkmark_description">privacy and policy checkmark</string>
+
+    <string name="password_screen_header">Create a password</string>
+    <string name="password_screen_subtitle">Please create a password</string>
+    <string name="password_screen_password">Password</string>
+    <string name="password_screen_create_password">Create password</string>
+    <string name="password_screen_confirm_password">Confirm password</string>
+
+    <string name="email_screen_notification_body">Something went wrong. Please try again later</string>
+    <string name="email_screen_notification_title">Registration Failure</string>
+
+    <!--    first_passcode screen res-->
+    <string name="first_passcode_screen_header">Create your Pass Code</string>
+    <string name="first_passcode_screen_body">Please set a 6-digit Pass Code.
+        \nYou will use it to log in and confirm transactions securely.\n\nMake sure to remember this code.
+        \nFor your safety, do not share it with anyone.
+    </string>
+
+    <!--    repeat_passcode screen res-->
+    <string name="repeat_passcode_screen_body">Please re-enter the same 6-digit Pass Code to confirm.\n\n\n\n</string>
+    <string name="repeat_passcode_screen_passcode_input_error_text">The codes do not match. Please try again.</string>
+
+    <!--    success_sign_up screen res-->
+    <string name="success_sign_up_screen_header">Congrats!</string>
+    <string name="success_sign_up_screen_body">You have successfully signed up with Andersen Bank.</string>
+
+</resources>

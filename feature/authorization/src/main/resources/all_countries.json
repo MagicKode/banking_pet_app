@@ -1,0 +1,252 @@
+[
+    {
+        "name": "Albania",
+        "countryCode": "AL",
+        "flagRes": "https://flagcdn.com/w320/al.png"
+    },
+    {
+        "name": "Armenia",
+        "countryCode": "AM",
+        "flagRes": "https://flagcdn.com/w320/am.png"
+    },
+    {
+        "name": "Austria",
+        "countryCode": "AT",
+        "flagRes": "https://flagcdn.com/w320/at.png"
+    },
+    {
+        "name": "Azerbaijan",
+        "countryCode": "AZ",
+        "flagRes": "https://flagcdn.com/w320/az.png"
+    },
+    {
+        "name": "Belarus",
+        "countryCode": "BY",
+        "flagRes": "https://flagcdn.com/w320/by.png"
+    },
+    {
+        "name": "Belgium",
+        "countryCode": "BE",
+        "flagRes": "https://flagcdn.com/w320/be.png"
+    },
+    {
+        "name": "Bosnia and Herzegovina",
+        "countryCode": "BA",
+        "flagRes": "https://flagcdn.com/w320/ba.png"
+    },
+    {
+        "name": "Bulgaria",
+        "countryCode": "BG",
+        "flagRes": "https://flagcdn.com/w320/bg.png"
+    },
+    {
+        "name": "China",
+        "countryCode": "CN",
+        "flagRes": "https://flagcdn.com/w320/cn.png"
+    },
+    {
+        "name": "Croatia",
+        "countryCode": "HR",
+        "flagRes": "https://flagcdn.com/w320/hr.png"
+    },
+    {
+        "name": "Cyprus",
+        "countryCode": "CY",
+        "flagRes": "https://flagcdn.com/w320/cy.png"
+    },
+    {
+        "name": "Czech Republic",
+        "countryCode": "CZ",
+        "flagRes": "https://flagcdn.com/w320/cz.png"
+    },
+    {
+        "name": "Denmark",
+        "countryCode": "DK",
+        "flagRes": "https://flagcdn.com/w320/dk.png"
+    },
+    {
+        "name": "Estonia",
+        "countryCode": "EE",
+        "flagRes": "https://flagcdn.com/w320/ee.png"
+    },
+    {
+        "name": "Finland",
+        "countryCode": "FI",
+        "flagRes": "https://flagcdn.com/w320/fi.png"
+    },
+    {
+        "name": "France",
+        "countryCode": "FR",
+        "flagRes": "https://flagcdn.com/w320/fr.png"
+    },
+    {
+        "name": "Georgia",
+        "countryCode": "GE",
+        "flagRes": "https://flagcdn.com/w320/ge.png"
+    },
+    {
+        "name": "Germany",
+        "countryCode": "DE",
+        "flagRes": "https://flagcdn.com/w320/de.png"
+    },
+    {
+        "name": "Greece",
+        "countryCode": "GR",
+        "flagRes": "https://flagcdn.com/w320/gr.png"
+    },
+    {
+        "name": "Hungary",
+        "countryCode": "HU",
+        "flagRes": "https://flagcdn.com/w320/hu.png"
+    },
+    {
+        "name": "Iceland",
+        "countryCode": "IS",
+        "flagRes": "https://flagcdn.com/w320/is.png"
+    },
+    {
+        "name": "India",
+        "countryCode": "IN",
+        "flagRes": "https://flagcdn.com/w320/in.png"
+    },
+    {
+        "name": "Iran",
+        "countryCode": "IR",
+        "flagRes": "https://flagcdn.com/w320/ir.png"
+    },
+    {
+        "name": "Ireland",
+        "countryCode": "IE",
+        "flagRes": "https://flagcdn.com/w320/ie.png"
+    },
+    {
+        "name": "Italy",
+        "countryCode": "IT",
+        "flagRes": "https://flagcdn.com/w320/it.png"
+    },
+    {
+        "name": "Kazakhstan",
+        "countryCode": "KZ",
+        "flagRes": "https://flagcdn.com/w320/kz.png"
+    },
+    {
+        "name": "Kyrgyzstan",
+        "countryCode": "KG",
+        "flagRes": "https://flagcdn.com/w320/kg.png"
+    },
+    {
+        "name": "Latvia",
+        "countryCode": "LV",
+        "flagRes": "https://flagcdn.com/w320/lv.png"
+    },
+    {
+        "name": "Lithuania",
+        "countryCode": "LT",
+        "flagRes": "https://flagcdn.com/w320/lt.png"
+    },
+    {
+        "name": "Moldova",
+        "countryCode": "MD",
+        "flagRes": "https://flagcdn.com/w320/md.png"
+    },
+    {
+        "name": "Mongolia",
+        "countryCode": "MN",
+        "flagRes": "https://flagcdn.com/w320/mn.png"
+    },
+    {
+        "name": "Netherlands",
+        "countryCode": "NL",
+        "flagRes": "https://flagcdn.com/w320/nl.png"
+    },
+    {
+        "name": "Norway",
+        "countryCode": "NO",
+        "flagRes": "https://flagcdn.com/w320/no.png"
+    },
+    {
+        "name": "Pakistan",
+        "countryCode": "PK",
+        "flagRes": "https://flagcdn.com/w320/pk.png"
+    },
+    {
+        "name": "Poland",
+        "countryCode": "PL",
+        "flagRes": "https://flagcdn.com/w320/pl.png"
+    },
+    {
+        "name": "Portugal",
+        "countryCode": "PT",
+        "flagRes": "https://flagcdn.com/w320/pt.png"
+    },
+    {
+        "name": "Romania",
+        "countryCode": "RO",
+        "flagRes": "https://flagcdn.com/w320/ro.png"
+    },
+    {
+        "name": "Russia",
+        "countryCode": "RU",
+        "flagRes": "https://flagcdn.com/w320/ru.png"
+    },
+    {
+        "name": "Serbia",
+        "countryCode": "RS",
+        "flagRes": "https://flagcdn.com/w320/rs.png"
+    },
+    {
+        "name": "Slovakia",
+        "countryCode": "SK",
+        "flagRes": "https://flagcdn.com/w320/sk.png"
+    },
+    {
+        "name": "Slovenia",
+        "countryCode": "SI",
+        "flagRes": "https://flagcdn.com/w320/si.png"
+    },
+    {
+        "name": "Spain",
+        "countryCode": "ES",
+        "flagRes": "https://flagcdn.com/w320/es.png"
+    },
+    {
+        "name": "Sweden",
+        "countryCode": "SE",
+        "flagRes": "https://flagcdn.com/w320/se.png"
+    },
+    {
+        "name": "Switzerland",
+        "countryCode": "CH",
+        "flagRes": "https://flagcdn.com/w320/ch.png"
+    },
+    {
+        "name": "Tajikistan",
+        "countryCode": "TJ",
+        "flagRes": "https://flagcdn.com/w320/tj.png"
+    },
+    {
+        "name": "Turkey",
+        "countryCode": "TR",
+        "flagRes": "https://flagcdn.com/w320/tr.png"
+    },
+    {
+        "name": "Turkmenistan",
+        "countryCode": "TM",
+        "flagRes": "https://flagcdn.com/w320/tm.png"
+    },
+    {
+        "name": "Ukraine",
+        "countryCode": "UA",
+        "flagRes": "https://flagcdn.com/w320/ua.png"
+    },
+    {
+        "name": "United Kingdom",
+        "countryCode": "GB",
+        "flagRes": "https://flagcdn.com/w320/gb.png"
+    },
+    {
+        "name": "Uzbekistan",
+        "countryCode": "UZ",
+        "flagRes": "https://flagcdn.com/w320/uz.png"
+    }
+]

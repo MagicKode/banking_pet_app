@@ -1,0 +1,120 @@
+stages:
+  - lint
+  - build
+  - test
+  - sonar
+  - detekt
+
+variables:
+  ANDROID_SDK_ROOT: "/opt/android-sdk"
+  ANDROID_SDK_VERSION: "9123335"
+
+image: $AND_DOCKER_PROXY_REGISTRY_NAME/gradle:8.6-jdk17-focal
+
+#Install Android SDK
+before_script:
+  - apt-get update && apt-get install -y wget
+  - mkdir /opt/android-sdk
+  - mkdir -p ${ANDROID_SDK_ROOT}/cmdline-tools && wget https://dl.google.com/android/repository/commandlinetools-linux-${ANDROID_SDK_VERSION}_latest.zip
+  - unzip *tools*linux*.zip -d ${ANDROID_SDK_ROOT}/cmdline-tools
+  - mv ${ANDROID_SDK_ROOT}/cmdline-tools/cmdline-tools ${ANDROID_SDK_ROOT}/cmdline-tools/tools
+  - rm *tools*linux*.zip
+  - PATH=${PATH}:${ANDROID_SDK_ROOT}/cmdline-tools/tools/bin:${ANDROID_SDK_ROOT}/platform-tools:${ANDROID_SDK_ROOT}/emulator
+  - yes | sdkmanager --licenses || true
+  - sdkmanager "platforms;android-33" "build-tools;33.0.1"
+  - export GRADLE_USER_HOME=$(pwd)/.gradle
+  - chmod +x ./gradlew
+  - java -version
+
+# # Basic android and gradle stuff
+# # Check linting
+lintDebug:
+  interruptible: true
+  stage: lint
+  script:
+    - ./gradlew -Pci --console=plain :app:lintDebug -PbuildDir=lint
+  tags:
+    - docker
+  needs: []
+  
+
+# Make Project
+assembleDebug:
+  interruptible: true
+  stage: build
+  script:
+    - ./gradlew assembleDebug
+    - ls app/build/outputs/ || true
+  artifacts:
+    paths:
+      - app/build/outputs/
+    expire_in: 1 week
+  tags:
+    - docker
+  rules:
+    - if: $CI_COMMIT_BRANCH == "develop"
+  needs: ["lintDebug"]
+
+  #Run detekt
+detekt:
+  interruptible: true
+  stage: detekt
+  script:
+    - ./gradlew detekt
+  tags:
+    - docker
+  needs: ["lintDebug"]
+
+detekt_precheck:
+  stage: detekt
+  only:
+    - merge_requests
+  script:
+    - ./gradlew detekt
+  tags:
+    - docker
+
+  # Run all tests, if any fails, interrupt the pipeline(fail it)
+debugTests:
+  interruptible: true
+  stage: test
+  script:
+    - ./gradlew -Pci --console=plain testDebug
+  tags:
+    - docker
+  needs: ["lintDebug"]
+
+# Run sonar tests publish result to https://sonarqube9.andersenlab.com/dashboard?id=rmt-mobile-new-android
+sonar:
+  stage: sonar
+  image:
+    name: $AND_DOCKER_PROXY_REGISTRY_NAME/sonarsource/sonar-scanner-cli:4.8
+  before_script:
+    - echo "Starting step sonar"
+  variables:
+    SONAR_PROJECT_BASE_DIR: "$CI_PROJECT_DIR"
+    SONAR_USER_HOME: "${CI_PROJECT_DIR}/.sonar" # Defines the location of the analysis task cache
+    GIT_DEPTH: 0 # Tells git to fetch all the branches of the project, required by the analysis task
+  cache:
+    key: $CI_COMMIT_REF_SLUG
+    paths:
+      - .sonar/cache
+  script:
+    - /usr/bin/entrypoint.sh sonar-scanner
+      -Dsonar.projectName=$CI_PROJECT_NAME
+      -Dsonar.projectKey=$CI_PROJECT_NAME
+      -Dsonar.sources=.
+      -Dsonar.host.url=$SONAR_HOST_URL
+      -Dsonar.login=$SONAR_TOKEN
+      -Dsonar.projectVersion=1.0
+      -Dsonar.links.ci=$CI_PIPELINE_URL
+      -Dsonar.language=kotlin
+      -Dsonar.sourceEncoding=UTF-8
+      -Dsonar.exclusions=**/*Fragment*,**/*Activity*,**/*Adapter*,**/*ViewPager*,**/*ViewHolder*,**/*Provider*,**/*Epy*,**/*Model*,**/*Journey*,**/*App*,**/*Delegate.*,**/*View.*,**/view/**/*,**/view/**/*,**/epoxy/model/**/*,**/*Preview.*,**/*Module*,**/router/*,**/repository/proofofpayment/*
+      -Dsonar.issuesReport.html.enable=true
+  tags:
+    - docker
+  needs: []
+  rules:
+    - if: $CI_COMMIT_BRANCH == "develop"
+    - if: $CI_PIPELINE_SOURCE == 'merge_request_event'

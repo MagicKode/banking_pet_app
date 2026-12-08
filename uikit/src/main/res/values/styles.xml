@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="CustomDatePickerDialog" parent="ThemeOverlay.MaterialComponents.MaterialCalendar">
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearance.App.Calendar</item>
+        <item name="colorPrimary">#FFFFBC1F</item>
+        <item name="colorOnPrimary">#FF1A120B</item>
+        <item name="materialCalendarHeaderLayout">@style/materialCalendarHeaderLayout</item>
+        <item name="materialCalendarHeaderTitle">@style/materialCalendarHeaderTitle</item>
+        <item name="materialCalendarStyle">@style/myMaterialCalendar</item>
+    </style>
+
+    <style name="myMaterialCalendar" parent="Widget.MaterialComponents.MaterialCalendar">
+        <item name="colorSurface">#FFFFFF</item>
+        <item name="dayTodayStyle">@style/materialCalendarDayTodayStyle</item>
+        <item name="daySelectedStyle">@style/materialCalendarDaySelectedStyle</item>
+    </style>
+
+    <style name="materialCalendarDayTodayStyle" parent="Widget.MaterialComponents.MaterialCalendar">
+        <item name="itemStrokeWidth">1dp</item>
+        <item name="itemStrokeColor">#FFFFBC1F</item>
+        <item name="itemFillColor">#FFFFFF</item>
+        <item name="itemTextColor">#FFFFBC1F</item>
+        <item name="itemShapeAppearance">@style/ShapeAppearance.App.SmallComponent</item>
+    </style>
+
+    <style name="materialCalendarDaySelectedStyle" parent="Widget.MaterialComponents.MaterialCalendar">
+        <item name="itemFillColor">#FFFFBC1F</item>
+        <item name="itemTextColor">#FFFFFF</item>
+        <item name="itemShapeAppearance">@style/ShapeAppearance.App.SmallComponent</item>
+    </style>
+
+    <style name="materialCalendarHeaderLayout" parent="Widget.MaterialComponents.MaterialCalendar.HeaderLayout">
+        <item name="android:background">#FFFFFF</item>
+    </style>
+
+    <style name="materialCalendarHeaderTitle" parent="Widget.MaterialComponents.MaterialCalendar.HeaderTitle">
+        <item name="android:textColor">#FF545454</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="ShapeAppearance.App.SmallComponent" parent="ShapeAppearance.MaterialComponents.SmallComponent">
+        <item name="cornerSize">20dp</item>
+    </style>
+
+    <style name="ShapeAppearance.App.Calendar" parent="ShapeAppearanceOverlay.MaterialComponents.MaterialCalendar.Day">
+        <item name="cornerSize">25dp</item>
+    </style>
+</resources>

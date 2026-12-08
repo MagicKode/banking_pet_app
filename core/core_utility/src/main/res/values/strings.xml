@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="digital_bank">Digital bank</string>
+    <string name="digital_bank_subtitle">Experience financial freedom with our fully digital bank, featuring instant transfers, and top-tier security.</string>
+    <string name="_24_7_accessibility">24/7 Accessibility</string>
+    <string name="accessibility_subtitle">Manage your finances anytime, anywhere with around-the-clock access via mobile app.</string>
+    <string name="personalized_tools">Personalized Tools:</string>
+    <string name="personalized_tools_subtitle">Utilize advanced financial tools and insights tailored to your spending habits and financial goals.</string>
+    <string name="welcome_screen_sign_in_action">Log in</string>
+    <string name="welcome_screen_sign_up_action">Sign up</string>
+</resources>

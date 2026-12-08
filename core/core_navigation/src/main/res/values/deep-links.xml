@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--TODO Replace with the actual deepLink resource-->
+    <string name="fragment_deepLink" translatable="false">"easyfin-mobile://fragment"</string>
+</resources>

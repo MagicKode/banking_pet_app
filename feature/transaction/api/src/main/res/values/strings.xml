@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="main_page_last_transactions">Last transactions</string>
+    <string name="main_page_no_transactions_yet">No transactions yet</string>
+    <string name="main_page_transaction_image">Transaction Image</string>
+
+    <string name="history_tab_no_transactions_subtitle">You have not made any transactions yet. After your first transaction, you will be able to view it here.</string>
+</resources>

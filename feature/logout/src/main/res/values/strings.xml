@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="log_out_title">Log out</string>
+    <string name="log_out_body">Are you sure you want to log out?</string>
+    <string name="log_out_cancel">Cancel</string>
+    <string name="log_out_decline">Log out</string>
+</resources>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="user_menu">User Menu</string>
+    <string name="profile_and_security">Profile &amp; Security</string>
+    <string name="personal_data">Personal Data</string>
+    <string name="no_accounts_yet">No accounts yet</string>
+    <string name="change_password">Change Password</string>
+    <string name="change_passcode">Change Passcode</string>
+    <string name="faq">FAQ</string>
+    <string name="notifications_and_support">Notifications &amp; Support</string>
+    <string name="notifications">Notifications</string>
+    <string name="bank_support">Bank support</string>
+    <string name="banking">Banking</string>
+    <string name="general_information">General Information</string>
+    <string name="sign_out">Sign-out</string>
+
+    <string name="personal_information">Personal information</string>
+    <string name="first_name">First name</string>
+    <string name="middle_name">Middle name (optional)</string>
+    <string name="last_name">Last name</string>
+    <string name="date_of_birth">Date of birth</string>
+    <string name="pesel_number">PESEL number</string>
+    <string name="id_document_data">Document Data</string>
+    <string name="type_document">Document type</string>
+    <string name="id_document_number">Document number</string>
+    <string name="id_document_issuing_country">Document issuing country</string>
+    <string name="issue_date">Issue date</string>
+    <string name="expiry_date">Expiry date</string>
+    <string name="address_information">Residental Address</string>
+    <string name="postcode">Postcode (optional)</string>
+    <string name="street_name">Street name</string>
+    <string name="building_house_number">Building / house number</string>
+    <string name="apartment_number">Apartment number (optional)</string>
+    <string name="city">City</string>
+    <string name="contact_information">Contact information</string>
+    <string name="phone_number">Phone number</string>
+    <string name="email">Email</string>
+    <string name="personal_data_empty_state_message">No personal data available</string>
+
+    <string name="edit_personal_info_header">Edit Personal information</string>
+    <string name="save_btn">Save changes</string>
+
+
+</resources>
+

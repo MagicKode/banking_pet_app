@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="create_an_account">Create an Account</string>
+    <string name="my_accounts">My Accounts</string>
+    <string name="my_account">My Account</string>
+    <string name="accounts">Accounts</string>
+    <string name="accounts_information">Account information</string>
+    <string name="no_accounts_yet">No accounts yet</string>
+    <string name="issue_a_card">Issue a card</string>
+    <string name="information">Information</string>
+    <string name="history">History</string>
+    <string name="settings">Settings</string>
+    <string name="account_holder_s_name">Account holder\'s name</string>
+    <string name="open_date">Open date</string>
+    <string name="account_number">Account number</string>
+    <string name="balance">Balance</string>
+    <string name="contract_number">Contract number</string>
+    <string name="bic">BIC</string>
+    <string name="set_up_notifications">Set up notifications</string>
+    <string name="make_an_account_a_major_one">Make an account a major one</string>
+    <string name="account_statement">Account statement</string>
+    <string name="close_an_account">Close an account</string>
+    <string name="the_data_are_copied_to_clipboard">The data are copied to clipboard</string>
+    <string name="something_went_wrong_the_data_are_not_copied">Oops, something went wrong, the data are not copied. Please, try again</string>
+    <string name="app_name_logo">EasyFin</string>
+    <!--    create account res-->
+
+    <string name="create_an_account_header">Create an account</string>
+
+    <!--    choose account type res-->
+    <string name="choose_account_type_current_account">Current account</string>
+    <string name="choose_account_type_currency_account">Currency account</string>
+    <string name="choose_account_type_account_name">Account name</string>
+
+    <!--    close an account dialog-->
+    <string name="close_an_account_title">Close an account</string>
+    <string name="close_an_account_body_text">Are you sure you want to close this account?</string>
+
+    <!--    confirmation close aln account dialog-->
+    <string name="confirmation_close_an_account_title">Account closed</string>
+    <string name="confirmation_close_an_account_body_text">Your account has been successfully closed</string>
+
+    <!--    account statement screen-->
+    <string name="account_statement_header">Account statement</string>
+    <string name="account_statement_receive_monthly_statement">Receive a monthly statement</string>
+    <string name="account_statement_receive_monthly_statement_description">The system will send you a PDF-format account statement to your email address on the last day of each month.</string>
+    <string name="account_statement_generate_statement_navigation_item">Generate a new account statement</string>
+    <string name="account_statement_activated_dialog_title">Monthly statement activated</string>
+    <string name="account_statement_activated_dialog_body">Monthly account statement will be sent to your registered email address in PDF format on the last day of each month.</string>
+    <string name="account_statement_deactivated_dialog_title">Monthly statement deactivated</string>
+    <string name="account_statement_deactivated_dialog_body">The system stops sending monthly statements to my email address.</string>
+
+<!--    card component-->
+    <string name="card_component_card_holder_name">Card holder name</string>
+    <string name="card_component_expired_date">Expired date</string>
+</resources>

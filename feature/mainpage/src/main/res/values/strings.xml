@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="transactions">Transactions</string>
+    <string name="products">Products</string>
+    <string name="main">Main</string>
+    <string name="history">History</string>
+    <string name="more">More</string>
+
+    <string name="main_page_currency">Currency</string>
+    <string name="main_page_buy">Buy</string>
+    <string name="main_page_sell">Sell</string>
+    <string name="main_page_currency_exchange_rate">Currency exchange rate</string>
+    <string name="main_page_templates">Templates</string>
+    <string name="main_page_no_templates_available">No templates yet</string>
+
+    <string name="page_in_development">Page in development</string>
+    <string name="products_screen_header">Products</string>
+    <string name="products_screen_nav_tab_accounts">Accounts</string>
+    <string name="products_screen_nav_tab_cards">Cards</string>
+    <string name="products_screen_nav_tab_deposits">Deposits</string>
+    <string name="products_screen_nav_tab_loans">Loans</string>
+    <string name="products_screen_nav_tab_investments">Investments</string>
+    <string name="products_screen_my_account_title">My accounts</string>
+    <string name="products_screen_clickable_text">Create a new account</string>
+    <string name="products_screen_empty_my_accounts_card_header">No accounts yet</string>
+    <string name="products_screen_empty_my_accounts_card_text">You have not created any transactions yet.
+        All your accounts will be able here.</string>
+
+</resources>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_continue">Continue</string>
+    <string name="click_tag">Click %1$s tag</string>
+    <string name="clear_tag">Clear %1$s tag</string>
+    <string name="close_menu">Close menu</string>
+    <string name="open_menu">Open menu</string>
+    <string name="deselect_item">Deselect %1$s</string>
+    <string name="select_item">Select %1$s</string>
+    <string name="clear_text">Clear text</string>
+    <string name="select_date">Select date</string>
+    <string name="hide_password">Hide password</string>
+    <string name="show_password">Show password</string>
+    <string name="search">Search</string>
+    <string name="go_back">Go back</string>
+    <string name="ok">OK</string>
+    <string name="no_data">No data</string>
+    <string name="cancel">Cancel</string>
+    <string name="confirm">Confirm</string>
+    <string name="attach_file">Attach file</string>
+    <string name="choose_date">Choose date</string>
+    <string name="show_more">Show more</string>
+    <string name="analytics">Analytics</string>
+    <string name="analytics_view_more">View more</string>
+    <string name="analytics_no_analytics_yet">No analytics yet</string>
+    <string name="attention">Attention</string>
+    <string name="pay_attention">Please pay attention to this important message.</string>
+    <string name="attention_text">Don’t install apps at the request of strangers</string>
+    <string name="attention_description">Do not install applications at the request of strangers – scammers often make such requests.</string>
+    <string name="no_templates_yet">No templates yet</string>
+    <string name="no_transactions_yet">No transactions yet</string>
+    <string name="templates_see_all">See all</string>
+    <string name="pln">PLN</string>
+    <string name="usd">USD</string>
+    <string name="eur">EUR</string>
+    <string name="free">FREE</string>
+    <string name="balance_with_currency">%1$s %2$s</string>
+    <string name="page_in_development">Page in development</string>
+    <string name="error_dialog_title">Something went wrong</string>
+    <string name="error_dialog_body">Please try again later or contact customer support.</string>
+    <string name="icon_checkmark_on_green_background_description">Checkmark on green background</string>
+</resources>
